@@ -1,0 +1,6 @@
+{
+  "name": "Calcify — Smart Calculator",
+  "description": "A modern, responsive calculator web application with keyboard support, calculation history, and light/dark themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
